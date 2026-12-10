@@ -1408,6 +1408,8 @@ https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design
 https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api/
 + API design guide by Google:
 https://cloud.google.com/apis/design
++ API design guide by DesignGurus.io (resource modeling, errors, pagination, versioning, rate limiting, webhooks):
+https://github.com/design-gurus/api-design-interview
 
 
 # Further General Background Reading + Watching
